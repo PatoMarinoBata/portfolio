@@ -62,7 +62,7 @@ export const defaultTexts = {
     studies: {
       title: "Estudios & logros",
       items: [
-        "⚡ Ingeniería en Sistemas de Información – UTN FRD\nCursada terminada",
+        "⚡ Ingeniero en Sistemas de Información – UTN FRD\nGraduado",
         "Scrum Master / Metodologías Ágiles",
         "Certificaciones en Jira, Power BI, DevOps",
         "Project Management Institute\nLideré a la UTN FRD en la Liga GP+, representando a la Argentina por primera vez en una competición del PMI y clasificándola a los Playoffs.",
@@ -151,7 +151,7 @@ export const defaultTexts = {
     studies: {
       title: "Studies & Accomplishments",
       items: [
-        "⚡ Bachelor in Information Systems Engineering – UTN FRD\nCoursework completed",
+        "⚡ Information Systems Engineering – UTN FRD\nGraduated",
         "Scrum Master / Agile Methodologies",
         "Certifications in Jira, Power BI, DevOps",
         "Project Management Institute\nI led UTN FRD in the GP+ League, representing Argentina for the first time in a PMI competition and qualifying the team for the Playoffs.",
